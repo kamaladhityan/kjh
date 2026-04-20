@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width,initial-scale=1" />
+		<title>Login - Birthday Wishes</title>
+		<link rel="stylesheet" href="styles.css" />
+	</head>
+	<body>
+		<div class="page-bg">
+			<div class="login-card" role="main">
+				<h1 class="logo">Birthday Wishes</h1>
+				<p class="lead">Please sign in to view the surprise</p>
+
+				<form id="loginForm" onsubmit="return false;">
+					<label class="field">
+						<span>Username</span>
+						<input id="username" type="text" autocomplete="off" required />
+					</label>
+
+					<label class="field">
+						<span>Password</span>
+						<input id="password" type="password" required />
+					</label>
+
+					<div class="actions">
+						<button id="loginBtn" class="btn">Enter</button>
+					</div>
+
+					<p id="error" class="error" aria-live="polite"></p>
+				</form>
+			</div>
+
+			<div class="corner-decor">
+				<div class="pulse"></div>
+			</div>
+		</div>
+
+		<script src="script.js"></script>
+	</body>
+</html>
